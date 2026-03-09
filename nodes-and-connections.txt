@@ -1,0 +1,322 @@
+# ==========================================
+# 1. C# VE .NET CORE EKOSİSTEMİ (ATOMİK -> İLERİ)
+# ==========================================
+Değişken Tipleri (int, string) -> C# Temelleri
+Değer Tipleri (Value Types) -> C# Bellek Yönetimi
+Referans Tipleri (Reference Types) -> C# Bellek Yönetimi
+C# Bellek Yönetimi -> C# Temelleri
+Garbage Collection (GC) -> C# Bellek Yönetimi
+Döngüler (for, while, foreach) -> C# Temelleri
+If/Else Yapıları -> C# Temelleri
+Switch/Case İfadeleri -> C# Temelleri
+C# Temelleri -> Nesne Yönelimli Programlama (C#)
+Sınıflar (Classes) -> Nesne Yönelimli Programlama (C#)
+Structs -> Nesne Yönelimli Programlama (C#)
+Records -> C# İleri Seviye Özellikler
+Kalıtım (Inheritance) -> Nesne Yönelimli Programlama (C#)
+Arayüzler (Interfaces) -> Nesne Yönelimli Programlama (C#)
+Soyut Sınıflar (Abstract Classes) -> Nesne Yönelimli Programlama (C#)
+Çok Biçimlilik (Polymorphism) -> Nesne Yönelimli Programlama (C#)
+Kapsülleme (Encapsulation) -> Nesne Yönelimli Programlama (C#)
+Nesne Yönelimli Programlama (C#) -> C# İleri Seviye Özellikler
+Generics (T) -> C# İleri Seviye Özellikler
+Delegates -> C# İleri Seviye Özellikler
+Events -> C# İleri Seviye Özellikler
+LINQ Temelleri -> LINQ
+LINQ Yöntemleri (Where, Select) -> LINQ
+LINQ Gruplama (GroupBy) -> LINQ
+LINQ Birleştirme (Join) -> LINQ
+LINQ -> C# İleri Seviye Özellikler
+Asenkron Programlama (async) -> Task Parallel Library (TPL)
+Asenkron Programlama (await) -> Task Parallel Library (TPL)
+Task Parallel Library (TPL) -> C# İleri Seviye Özellikler
+C# İleri Seviye Özellikler -> .NET Core Mimarisi
+.NET Core Mimarisi -> ASP.NET Core Web API
+Dependency Injection (DI) Kurulumu -> .NET Core Mimarisi
+Service Lifetimes (Transient) -> Dependency Injection (DI) Kurulumu
+Service Lifetimes (Scoped) -> Dependency Injection (DI) Kurulumu
+Service Lifetimes (Singleton) -> Dependency Injection (DI) Kurulumu
+Middleware Katmanı -> ASP.NET Core Web API
+Özel Middleware Yazımı -> Middleware Katmanı
+Routing (Yönlendirme) -> ASP.NET Core Web API
+Controllers -> ASP.NET Core Web API
+Minimal APIs -> ASP.NET Core Web API
+Model Binding -> ASP.NET Core Web API
+Data Annotations -> Model Validation (Doğrulama)
+FluentValidation -> Model Validation (Doğrulama)
+Model Validation (Doğrulama) -> ASP.NET Core Web API
+Exception Handling (Hata Yönetimi) -> ASP.NET Core Web API
+Global Exception Handler -> Exception Handling (Hata Yönetimi)
+Serilog Entegrasyonu -> Loglama ve İzleme
+Loglama ve İzleme -> ASP.NET Core Web API
+JWT (JSON Web Token) -> Kimlik Doğrulama (Authentication)
+Cookie Authentication -> Kimlik Doğrulama (Authentication)
+Kimlik Doğrulama (Authentication) -> ASP.NET Core Güvenliği
+Role Based Access Control (RBAC) -> Yetkilendirme (Authorization)
+Claim Based Authorization -> Yetkilendirme (Authorization)
+Policy Based Authorization -> Yetkilendirme (Authorization)
+Yetkilendirme (Authorization) -> ASP.NET Core Güvenliği
+CORS (Cross-Origin Resource Sharing) -> ASP.NET Core Güvenliği
+ASP.NET Core Güvenliği -> Kurumsal Backend Mimarisi
+ASP.NET Core Web API -> Kurumsal Backend Mimarisi
+
+# ==========================================
+# 2. ENTITY FRAMEWORK CORE & VERİTABANI BAĞLANTILARI
+# ==========================================
+DbContext Sınıfı -> Entity Framework Core (EF Core)
+DbSet Tanımlamaları -> Entity Framework Core (EF Core)
+Entity Framework Core (EF Core) -> ORM (Object-Relational Mapping)
+Code First Yaklaşımı -> Entity Framework Core (EF Core)
+Migrations (Geçişler) -> Code First Yaklaşımı
+Fluent API -> EF Core Model Konfigürasyonu
+Data Annotations (EF) -> EF Core Model Konfigürasyonu
+EF Core Model Konfigürasyonu -> Entity Framework Core (EF Core)
+Bire-Bir İlişkiler (1:1) -> EF Core İlişki Yönetimi
+Bire-Çok İlişkiler (1:N) -> EF Core İlişki Yönetimi
+Çoka-Çok İlişkiler (N:M) -> EF Core İlişki Yönetimi
+EF Core İlişki Yönetimi -> Entity Framework Core (EF Core)
+Eager Loading (Include) -> EF Core Performans Optimizasyonu
+Lazy Loading -> EF Core Performans Optimizasyonu
+Explicit Loading -> EF Core Performans Optimizasyonu
+No-Tracking Sorgular -> EF Core Performans Optimizasyonu
+EF Core Performans Optimizasyonu -> Entity Framework Core (EF Core)
+Entity Framework Core (EF Core) -> Kurumsal Backend Mimarisi
+Dapper Temelleri -> Micro-ORM Kullanımı
+Micro-ORM Kullanımı -> Kurumsal Backend Mimarisi
+
+# ==========================================
+# 3. POSTGRESQL & İLERİ VERİTABANI YÖNETİMİ
+# ==========================================
+Tablo Oluşturma (CREATE) -> PostgreSQL Temelleri
+Veri Ekleme (INSERT) -> PostgreSQL Temelleri
+Veri Güncelleme (UPDATE) -> PostgreSQL Temelleri
+Veri Silme (DELETE) -> PostgreSQL Temelleri
+PostgreSQL Temelleri -> İlişkisel Veritabanı Yönetimi
+Primary Key -> Veritabanı Kısıtlamaları (Constraints)
+Foreign Key -> Veritabanı Kısıtlamaları (Constraints)
+Unique Index -> Veritabanı Kısıtlamaları (Constraints)
+Check Constraints -> Veritabanı Kısıtlamaları (Constraints)
+Veritabanı Kısıtlamaları (Constraints) -> PostgreSQL Temelleri
+İç Birleştirme (INNER JOIN) -> PostgreSQL İlişkileri
+Dış Birleştirme (LEFT/RIGHT JOIN) -> PostgreSQL İlişkileri
+Tam Birleştirme (FULL OUTER JOIN) -> PostgreSQL İlişkileri
+PostgreSQL İlişkileri -> İlişkisel Veritabanı Yönetimi
+JSONB Veri Tipi -> İleri PostgreSQL Özellikleri
+Array Veri Tipi -> İleri PostgreSQL Özellikleri
+İleri PostgreSQL Özellikleri -> İlişkisel Veritabanı Yönetimi
+CTE (Common Table Expressions) -> Gelişmiş SQL Sorguları
+Recursive CTE -> Gelişmiş SQL Sorguları
+Window Functions (OVER, PARTITION BY) -> Gelişmiş SQL Sorguları
+Gelişmiş SQL Sorguları -> İlişkisel Veritabanı Yönetimi
+B-Tree İndeksler -> Veritabanı İndeksleme
+GIN İndeksler -> Veritabanı İndeksleme
+Hash İndeksler -> Veritabanı İndeksleme
+Veritabanı İndeksleme -> Veritabanı Optimizasyonu
+Veritabanı Optimizasyonu -> İlişkisel Veritabanı Yönetimi
+View Oluşturma -> Veritabanı Objeleri
+Materialized Views -> Veritabanı Objeleri
+Stored Procedures -> Veritabanı Objeleri
+Triggers -> Veritabanı Objeleri
+Veritabanı Objeleri -> İlişkisel Veritabanı Yönetimi
+İlişkisel Veritabanı Yönetimi -> Kurumsal Yazılım Altyapısı
+
+# ==========================================
+# 4. MODERN FRONTEND: JAVASCRIPT, TYPESCRIPT VE UI/UX
+# ==========================================
+Let ve Const -> JavaScript Temelleri
+Arrow Functions -> ES6+ Özellikleri
+Template Literals -> ES6+ Özellikleri
+Destructuring -> ES6+ Özellikleri
+Spread/Rest Operatörleri -> ES6+ Özellikleri
+ES6+ Özellikleri -> JavaScript Temelleri
+DOM Seçicileri -> DOM Manipülasyonu
+Event Listeners -> DOM Manipülasyonu
+DOM Manipülasyonu -> JavaScript Temelleri
+Promises -> Asenkron JavaScript
+Async/Await -> Asenkron JavaScript
+Fetch API -> Asenkron JavaScript
+Asenkron JavaScript -> JavaScript Temelleri
+JavaScript Temelleri -> Modern Frontend Geliştirme
+Statik Tipler (Static Types) -> TypeScript Temelleri
+Arayüzler (Interfaces - TS) -> TypeScript Temelleri
+Tipler (Type Aliases) -> TypeScript Temelleri
+Generics (TS) -> İleri TypeScript
+Utility Types (Partial, Pick, Omit) -> İleri TypeScript
+TypeScript Temelleri -> İleri TypeScript
+İleri TypeScript -> Modern Frontend Geliştirme
+Boşluk Kullanımı (Whitespace) -> Minimalist Arayüz Tasarımı
+Monospace Fontlar -> Minimalist Arayüz Tasarımı
+Grayscale Renk Paleti -> Minimalist Arayüz Tasarımı
+Sınır Çizgileri (Borders & Dividers) -> Minimalist Arayüz Tasarımı
+Gölge Kullanımı (Subtle Shadows) -> Minimalist Arayüz Tasarımı
+Minimalist Arayüz Tasarımı -> Modern UI/UX Tasarımı
+Kullanıcı Akışı (User Flow) -> Modern UI/UX Tasarımı
+Erişilebilirlik (A11y) -> Modern UI/UX Tasarımı
+Modern UI/UX Tasarımı -> Modern Frontend Geliştirme
+Flexbox -> CSS Modern Layouts
+CSS Grid -> CSS Modern Layouts
+CSS Modern Layouts -> Modern Frontend Geliştirme
+Tailwind CSS Temelleri -> Utility-First CSS
+Tailwind Konfigürasyonu -> Utility-First CSS
+Utility-First CSS -> Modern Frontend Geliştirme
+
+# ==========================================
+# 5. REACT VE NEXT.JS EKOSİSTEMİ
+# ==========================================
+Bileşen (Component) Mantığı -> React Temelleri
+JSX Sözdizimi -> React Temelleri
+Props İletimi -> React Temelleri
+React Temelleri -> React Geliştirme
+useState Hook -> React Hooks Kullanımı
+useEffect Hook -> React Hooks Kullanımı
+useRef Hook -> React Hooks Kullanımı
+useMemo Hook -> React Hooks Kullanımı
+useCallback Hook -> React Hooks Kullanımı
+React Hooks Kullanımı -> React Geliştirme
+Context API -> React State Yönetimi
+Zustand -> React State Yönetimi
+Redux Toolkit -> React State Yönetimi
+React State Yönetimi -> React Geliştirme
+React Router DOM -> React İstemci Yönlendirmesi (Client Routing)
+React İstemci Yönlendirmesi (Client Routing) -> React Geliştirme
+React Geliştirme -> Next.js Ekosistemi
+App Router -> Next.js Mimari Yapısı
+Pages Router -> Next.js Mimari Yapısı
+Next.js Mimari Yapısı -> Next.js Ekosistemi
+Sunucu Taraflı Oluşturma (SSR) -> Next.js Rendering Stratejileri
+Statik Site Oluşturma (SSG) -> Next.js Rendering Stratejileri
+Artımlı Statik Yenileme (ISR) -> Next.js Rendering Stratejileri
+İstemci Taraflı Oluşturma (CSR) -> Next.js Rendering Stratejileri
+Next.js Rendering Stratejileri -> Next.js Ekosistemi
+Server Components -> Next.js İleri Özellikler
+Client Components -> Next.js İleri Özellikler
+Route Handlers (API Routes) -> Next.js İleri Özellikler
+Next.js Middleware -> Next.js İleri Özellikler
+Next.js İleri Özellikler -> Next.js Ekosistemi
+Next.js Ekosistemi -> Modern Kurumsal Web Uygulamaları
+
+# ==========================================
+# 6. REACT NATIVE İLE MOBİL GELİŞTİRME
+# ==========================================
+View Bileşeni -> React Native Temelleri
+Text Bileşeni -> React Native Temelleri
+Image Bileşeni -> React Native Temelleri
+TextInput Bileşeni -> React Native Temelleri
+ScrollView -> React Native Temelleri
+FlatList -> React Native Temelleri
+React Native Temelleri -> Çapraz Platform Mobil Geliştirme
+React Navigation Stack -> React Native Yönlendirme (Navigation)
+React Navigation Tabs -> React Native Yönlendirme (Navigation)
+React Navigation Drawer -> React Native Yönlendirme (Navigation)
+React Native Yönlendirme (Navigation) -> Çapraz Platform Mobil Geliştirme
+StyleSheet Kullanımı -> React Native Tasarım
+Mobil Flexbox Mantığı -> React Native Tasarım
+Safe Area Yönetimi -> React Native Tasarım
+React Native Tasarım -> Çapraz Platform Mobil Geliştirme
+AsyncStorage -> Mobil Yerel Depolama
+Mobil Yerel Depolama -> Çapraz Platform Mobil Geliştirme
+Kamera Entegrasyonu -> React Native Cihaz Özellikleri
+Konum Servisleri (GPS) -> React Native Cihaz Özellikleri
+Bildirimler (Push Notifications) -> React Native Cihaz Özellikleri
+React Native Cihaz Özellikleri -> Çapraz Platform Mobil Geliştirme
+Reanimated Kütüphanesi -> İleri Seviye Mobil Animasyonlar
+Gesture Handler -> İleri Seviye Mobil Animasyonlar
+İleri Seviye Mobil Animasyonlar -> Çapraz Platform Mobil Geliştirme
+App Store Dağıtım Süreci -> Mobil Uygulama Yayınlama
+Google Play Dağıtım Süreci -> Mobil Uygulama Yayınlama
+Mobil Uygulama Yayınlama -> Çapraz Platform Mobil Geliştirme
+Çapraz Platform Mobil Geliştirme -> Kurumsal Mobil Çözümler
+
+# ==========================================
+# 7. PYTHON (ALTERNATİF BACKEND VE VERİ)
+# ==========================================
+Python Veri Tipleri -> Python Temelleri
+Python Listeleri ve Sözlükleri (Dicts) -> Python Temelleri
+Python Temelleri -> Python Geliştirme
+List Comprehensions -> İleri Python
+Decorators -> İleri Python
+Generators -> İleri Python
+İleri Python -> Python Geliştirme
+Django ORM -> Django Framework
+Django Admin -> Django Framework
+Django Framework -> Python Backend Mimarisi
+Pydantic Modelleri -> FastAPI Framework
+FastAPI Router -> FastAPI Framework
+FastAPI Framework -> Python Backend Mimarisi
+Python Backend Mimarisi -> Kurumsal Backend Mimarisi
+Pandas Kütüphanesi -> Veri Analizi Temelleri
+NumPy Kütüphanesi -> Veri Analizi Temelleri
+Veri Analizi Temelleri -> Veri Bilimi ve Analitik
+
+# ==========================================
+# 8. YAZILIM MİMARİSİ, SAAS VE ERP SİSTEMLERİ
+# ==========================================
+SOLID - Single Responsibility -> SOLID Prensipleri
+SOLID - Open/Closed -> SOLID Prensipleri
+SOLID - Liskov Substitution -> SOLID Prensipleri
+SOLID - Interface Segregation -> SOLID Prensipleri
+SOLID - Dependency Inversion -> SOLID Prensipleri
+SOLID Prensipleri -> İleri Yazılım Mimarisi
+Repository Pattern -> Tasarım Desenleri (Design Patterns)
+Unit of Work Pattern -> Tasarım Desenleri (Design Patterns)
+Singleton Pattern -> Tasarım Desenleri (Design Patterns)
+Factory Pattern -> Tasarım Desenleri (Design Patterns)
+Observer Pattern -> Tasarım Desenleri (Design Patterns)
+Tasarım Desenleri (Design Patterns) -> İleri Yazılım Mimarisi
+Monolitik Mimari -> Mimari Desenler (Architectural Patterns)
+Mikroservis Mimarisi -> Mimari Desenler (Architectural Patterns)
+Clean Architecture -> Mimari Desenler (Architectural Patterns)
+Mimari Desenler (Architectural Patterns) -> İleri Yazılım Mimarisi
+İleri Yazılım Mimarisi -> Kurumsal Yazılım Altyapısı
+Ayrı Veritabanı Modeli -> Multi-tenant Veri İzolasyonu
+Paylaşımlı Veritabanı, Ayrı Şema -> Multi-tenant Veri İzolasyonu
+Paylaşımlı Veritabanı, Row-Level Security -> Multi-tenant Veri İzolasyonu
+Multi-tenant Veri İzolasyonu -> SaaS Mimari Tasarımı
+Tenant Çözümleme (Subdomain/Header) -> SaaS Mimari Tasarımı
+Abonelik Yönetimi (Stripe/Iyzico) -> SaaS Mimari Tasarımı
+Kullanıcı Kotaları ve Sınırlandırmalar -> SaaS Mimari Tasarımı
+SaaS Mimari Tasarımı -> Yazılım Girişimciliği ve Ürün
+Envanter Yönetimi Modülü -> ERP Sistem Tasarımı
+Stok Takibi ve Depo Yönetimi -> Envanter Yönetimi Modülü
+Cari Hesap Yönetimi -> Finans ve Muhasebe Modülü
+Fatura ve İrsaliye Kesimi -> Finans ve Muhasebe Modülü
+Bütçe Planlama -> Finans ve Muhasebe Modülü
+Finans ve Muhasebe Modülü -> ERP Sistem Tasarımı
+QR Menü Entegrasyonu -> Sektörel Yazılım Çözümleri
+Site/Apartman Aidat Yönetimi -> Sektörel Yazılım Çözümleri
+Tekstil Üretim Takibi -> Sektörel Yazılım Çözümleri
+Sektörel Yazılım Çözümleri -> Yazılım Girişimciliği ve Ürün
+ERP Sistem Tasarımı -> Yazılım Girişimciliği ve Ürün
+Kurumsal Yazılım Altyapısı -> Yazılım Girişimciliği ve Ürün
+
+# ==========================================
+# 9. DEVOPS, VERSİYON KONTROL VE KALİTE YÖNETİMİ
+# ==========================================
+Git Commit/Push/Pull -> Git Temelleri
+Git Branching (Dallanma) -> Git Temelleri
+Git Merge ve Conflict Çözümü -> Git İleri Seviye
+Git Rebase -> Git İleri Seviye
+Git Temelleri -> Versiyon Kontrol Sistemleri
+Git İleri Seviye -> Versiyon Kontrol Sistemleri
+Versiyon Kontrol Sistemleri -> Takım İçi Geliştirme Süreçleri
+Dockerfile Yazımı -> Docker Temelleri
+Docker Images ve Containers -> Docker Temelleri
+Docker Compose -> Docker İleri Seviye
+Docker Temelleri -> Konteynerizasyon (Containerization)
+Docker İleri Seviye -> Konteynerizasyon (Containerization)
+Konteynerizasyon (Containerization) -> DevOps Süreçleri
+GitHub Actions -> CI/CD Pipeline Kurulumu
+GitLab CI -> CI/CD Pipeline Kurulumu
+CI/CD Pipeline Kurulumu -> DevOps Süreçleri
+DevOps Süreçleri -> Kurumsal Yazılım Altyapısı
+Birim Testleri (Unit Tests - xUnit/Jest) -> Yazılım Kalite Güvencesi (QA)
+Entegrasyon Testleri -> Yazılım Kalite Güvencesi (QA)
+Uçtan Uca Testler (E2E - Cypress) -> Yazılım Kalite Güvencesi (QA)
+Yazılım Kalite Güvencesi (QA) -> Takım İçi Geliştirme Süreçleri
+SWOT Analizi Hazırlama -> Kurumsal Kalite Komite Süreçleri
+Performans Raporlama -> Kurumsal Kalite Komite Süreçleri
+Süreç İyileştirme Planları -> Kurumsal Kalite Komite Süreçleri
+Kurumsal Kalite Komite Süreçleri -> Proje ve Kalite Yönetimi
+Agile / Scrum Metodolojisi -> Proje ve Kalite Yönetimi
+Sprint Planlama -> Agile / Scrum Metodolojisi
+Proje ve Kalite Yönetimi -> Yazılım Girişimciliği ve Ürün

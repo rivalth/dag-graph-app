@@ -1,26 +1,149 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono",
+    Menlo, Consolas, "Liberation Mono", monospace;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* React Flow overrides */
+.react-flow__edge-path {
+  stroke: #888 !important;
+  stroke-width: 1.5 !important;
+}
+
+.dark .react-flow__edge-path {
+  stroke: #555 !important;
+}
+
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: #555 !important;
+  stroke-width: 2 !important;
+}
+
+.dark .react-flow__edge:hover .react-flow__edge-path {
+  stroke: #999 !important;
+}
+
+.react-flow__connection-line {
+  stroke: #aaa !important;
+  stroke-width: 1.5 !important;
+  stroke-dasharray: 6 3 !important;
+}
+
+.react-flow__handle {
+  transition: background-color 0.15s ease;
+}
+
+.react-flow__controls {
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+.dark .react-flow__controls {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4) !important;
+}
+
+.react-flow__controls-button {
+  width: 32px !important;
+  height: 32px !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.dark .react-flow__controls-button {
+  background-color: #1a1a1a !important;
+  border-color: #2a2a2a !important;
+}
+
+.react-flow__controls-button:last-child {
+  border-bottom: none !important;
+}
+
+.react-flow__controls-button svg {
+  fill: #666 !important;
+}
+
+.react-flow__controls-button:hover svg {
+  fill: #333 !important;
+}
+
+.dark .react-flow__controls-button svg {
+  fill: #888 !important;
+}
+
+.dark .react-flow__controls-button:hover svg {
+  fill: #ccc !important;
+}
+
+/* Selection box */
+.react-flow__selection {
+  border: 1px solid #999 !important;
+  background: rgba(150, 150, 150, 0.08) !important;
+}
+
+/* --- Rendering Performance & LoD Optimizations --- */
+
+/* 1. LoD (Level of Detail): Hide node text and badges when zoomed out */
+.is-zoomed-out .node-label,
+.is-zoomed-out .node-badge {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Hide handles when zoomed out to reduce DOM rendering load */
+.is-zoomed-out .react-flow__handle {
+  opacity: 0;
+}
+
+/* 2. Draft State (Panning/Zooming): Disable heavy box-shadows and transitions for 60fps */
+.is-panning .react-flow__node-skillNode {
+  box-shadow: none !important;
+  transition: none !important;
+}
+
+/* Disable edge transitions and animations during pan/zoom */
+.is-panning .react-flow__edge-path {
+  transition: none !important;
+  stroke-dasharray: none !important;
+}
+
+/* Minimap */
+.react-flow__minimap {
+  border-radius: 8px !important;
+  border: 1px solid #e5e5e5 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #333;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #555;
 }
